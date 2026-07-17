@@ -54,7 +54,9 @@ android_library {
 
     srcs: [
         "src/**/*.java",
+        "Extension/src/**/*.java",
         "src/**/*.kt",
+        "Extension/src/**/*.kt",
     ],
     exclude_srcs: [
         "src/com/android/settings/biometrics/fingerprint2/lib/**/*.kt",
@@ -63,6 +65,7 @@ android_library {
     use_resource_processor: true,
     resource_dirs: [
         "res",
+        "Extension/res",
         "res-export", // for external usage
         "res-product",
     ],

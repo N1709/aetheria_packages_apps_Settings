@@ -21,6 +21,19 @@
     android:key="top_level_settings">
 
     <PreferenceCategory
+        android:order="-150"
+        android:key="top_level_extension_category"
+        android:layout="@layout/settingslib_untitled_preference_category">
+        <com.android.settings.widget.HomepagePreference
+            android:fragment="com.android.settings.AetheriaExtensionSettings"
+            android:icon="@drawable/ic_extension_puzzle"
+            android:key="top_level_extension"
+            android:order="-150"
+            android:title="Aetheria Extension"
+            android:summary="Fitur eksklusif Aetheria"/>
+    </PreferenceCategory>
+
+    <PreferenceCategory
         android:order="-140"
         android:key="top_level_account_category"
         android:layout="@layout/settingslib_untitled_preference_category">
